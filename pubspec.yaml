@@ -1,0 +1,28 @@
+name: pago_movil_mvp
+description: Prototipo de compra y pago movil con salto a app bancaria y verificacion de referencia.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Abrir apps externas en Android (como la app del banco)
+  external_app_launcher: ^4.0.0
+
+  # Abrir enlaces web de respaldo en el navegador externo
+  url_launcher: ^6.3.0
+
+  # Seleccionar captura de pantalla opcional desde la galeria del telefono
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
